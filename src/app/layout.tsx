@@ -10,7 +10,7 @@ const ptSans = PT_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'EpoxCalculator',
+  title: 'Creation Vista',
   description: 'Resin and Price Calculator for your crafting needs.',
 };
 
@@ -20,7 +20,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <body className={`${ptSans.variable} font-body bg-background`}>
         {children}
         <Toaster />

@@ -55,9 +55,9 @@ export default function ResinCalculatorPage() {
   };
 
   return (
-    <div className="min-h-screen bg-pale-gray flex flex-col items-center justify-center p-4">
+    <div className="min-h-screen bg-background flex flex-col items-center justify-center p-4">
       <main className="w-full max-w-4xl mx-auto">
-        <h1 className="text-4xl font-bold text-center mb-2">EpoxCalculator</h1>
+        <h1 className="text-4xl font-bold text-center mb-2">Creation Vista</h1>
         <p className="text-center text-muted-foreground mb-8">
           Alphabet Resin Calculator
         </p>
@@ -126,7 +126,7 @@ export default function ResinCalculatorPage() {
                   <span>Total Weight:</span>
                   <strong>{calculation.weight.toFixed(2)} g</strong>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between font-bold text-base mt-2 pt-2 border-t">
                   <span>Recommended Mixture (+10%):</span>
                   <strong>{calculation.recommendedMixture.toFixed(2)} ml</strong>
                 </div>

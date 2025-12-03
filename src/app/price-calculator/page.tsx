@@ -67,9 +67,9 @@ export default function PriceCalculatorPage() {
   };
 
   return (
-    <div className="min-h-screen bg-pale-gray flex flex-col items-center justify-center p-4">
+    <div className="min-h-screen bg-background flex flex-col items-center justify-center p-4">
       <main className="w-full max-w-4xl mx-auto">
-        <h1 className="text-4xl font-bold text-center mb-2">EpoxCalculator</h1>
+        <h1 className="text-4xl font-bold text-center mb-2">Creation Vista</h1>
         <p className="text-center text-muted-foreground mb-8">
           Project Price Calculator
         </p>
@@ -105,8 +105,8 @@ export default function PriceCalculatorPage() {
                 <Input
                   id="material-cost"
                   type="number"
-                  value={materialCost}
-                  onChange={(e) => setMaterialCost(parseFloat(e.target.value))}
+                  value={materialCost || ''}
+                  onChange={(e) => setMaterialCost(parseFloat(e.target.value) || 0)}
                 />
               </div>
               {orderType === 'Online' && (
@@ -115,9 +115,9 @@ export default function PriceCalculatorPage() {
                   <Input
                     id="shipping-cost"
                     type="number"
-                    value={shippingCost}
+                    value={shippingCost || ''}
                     onChange={(e) =>
-                      setShippingCost(parseFloat(e.target.value))
+                      setShippingCost(parseFloat(e.target.value) || 0)
                     }
                   />
                 </div>
@@ -127,8 +127,8 @@ export default function PriceCalculatorPage() {
                 <Input
                   id="packing-cost"
                   type="number"
-                  value={packingCost}
-                  onChange={(e) => setPackingCost(parseFloat(e.target.value))}
+                  value={packingCost || ''}
+                  onChange={(e) => setPackingCost(parseFloat(e.target.value) || 0)}
                 />
               </div>
               {orderType === 'Online' && (
@@ -137,8 +137,8 @@ export default function PriceCalculatorPage() {
                   <Input
                     id="ad-cost"
                     type="number"
-                    value={adCost}
-                    onChange={(e) => setAdCost(parseFloat(e.target.value))}
+                    value={adCost || ''}
+                    onChange={(e) => setAdCost(parseFloat(e.target.value) || 0)}
                   />
                 </div>
               )}
@@ -147,9 +147,9 @@ export default function PriceCalculatorPage() {
                 <Input
                   id="time-consumed"
                   type="number"
-                  value={timeConsumed}
+                  value={timeConsumed || ''}
                   onChange={(e) =>
-                    setTimeConsumed(parseFloat(e.target.value))
+                    setTimeConsumed(parseFloat(e.target.value) || 0)
                   }
                 />
               </div>
@@ -198,7 +198,7 @@ export default function PriceCalculatorPage() {
                   <span>Profit:</span>
                   <strong>{calculation.profit.toFixed(2)} PKR</strong>
                 </div>
-                <div className="flex justify-between font-bold text-base mt-4">
+                <div className="flex justify-between font-bold text-base mt-4 pt-4 border-t">
                   <span>Final Total Project Price:</span>
                   <strong>{calculation.totalPrice.toFixed(2)} PKR</strong>
                 </div>
